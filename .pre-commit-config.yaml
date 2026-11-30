@@ -1,3 +1,7 @@
+# pre-commit.ci runs without network; uv-lock needs PyPI, so it runs only locally.
+ci:
+    skip: [uv-lock]
+
 repos:
     - repo: https://github.com/pre-commit/pre-commit-hooks
       rev: v6.0.0
