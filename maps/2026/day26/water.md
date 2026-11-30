@@ -37,7 +37,6 @@ boundaries layer [@icf-limite-municipios], from the ICF GeoServer
 
 ```python
 import subprocess
-import sys
 import tempfile
 import zipfile
 from pathlib import Path
@@ -48,8 +47,7 @@ import numpy as np
 from matplotlib import patheffects
 from shapely.geometry import Point, Polygon
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 BBOX = (-91.5, 11.5, -82.0, 18.5)  # lon/lat box around Honduras and its basins

@@ -34,7 +34,6 @@ OpenStreetMap [@openstreetmap], read from the Geofabrik extract of Honduras
 ```python
 import shutil
 import subprocess
-import sys
 import tempfile
 from pathlib import Path
 
@@ -43,8 +42,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import shapely
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 PBF_URL = "https://download.geofabrik.de/central-america/honduras-latest.osm.pbf"

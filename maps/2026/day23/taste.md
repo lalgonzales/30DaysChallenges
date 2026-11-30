@@ -40,7 +40,6 @@ its department. Two lots give no department and stay out.
 
 ```python
 import re
-import sys
 
 import geopandas as gpd
 import numpy as np
@@ -178,8 +177,7 @@ len(dots)
 ```python
 import matplotlib.pyplot as plt
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 plt.rcParams["font.family"] = "Source Sans 3"
 SERIF = "Noto Serif Display"

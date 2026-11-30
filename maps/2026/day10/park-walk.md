@@ -42,7 +42,6 @@ spreads each census area's people over its built-up pixels.
 ```python
 import shutil
 import subprocess
-import sys
 import tempfile
 from pathlib import Path
 
@@ -58,8 +57,7 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 PBF_URL = "https://download.geofabrik.de/central-america/honduras-latest.osm.pbf"

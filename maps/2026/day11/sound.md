@@ -36,8 +36,6 @@ its departments layer [@icf-limite-departamentos], both from the ICF GeoServer
 [@icf-geoserver].
 
 ```python
-import sys
-
 import geopandas as gpd
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -46,8 +44,7 @@ from matplotlib import patheffects
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 WFS = "https://geoserver.icf.gob.hn/icfpub/wfs"
 CRS = 32616  # WGS 84 / UTM zone 16N, the ICF layers' own CRS, in metres
