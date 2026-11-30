@@ -56,8 +56,6 @@ raises it, wind lowers it. Sun is left out: the map compares places, not a
 person standing in the sun.
 
 ```python
-import sys
-
 import geopandas as gpd
 import matplotlib.pyplot as plt
 import numpy as np
@@ -66,8 +64,7 @@ from matplotlib import patheffects
 from matplotlib.colors import TwoSlopeNorm
 from shapely.geometry import Point, box
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 STEP = 0.1  # degrees, the grid of feels_like.py

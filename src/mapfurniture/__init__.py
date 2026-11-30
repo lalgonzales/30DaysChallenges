@@ -4,11 +4,13 @@ Both assume a projected CRS in metres (e.g. UTM) and an axes drawn with
 `set_aspect("equal")`. Call them after the data is plotted and the limits set,
 so the scale bar's length is picked from the final view.
 
-Usage, from a notebook in maps/<year>/dayNN/:
+Usage:
 
-    import sys
-    sys.path.append("../..")  # maps/
-    from cartography import add_north_arrow, add_scale_bar
+    from mapfurniture import add_north_arrow, add_scale_bar
+
+In this repo `uv sync` installs it; elsewhere, from the git URL:
+
+    uv add "mapfurniture @ git+https://github.com/lalgonzales/30DaysChallenges"
 """
 
 import math

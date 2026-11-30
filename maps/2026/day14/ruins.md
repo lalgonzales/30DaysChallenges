@@ -49,7 +49,6 @@ temporary folder that is deleted at the end of the notebook.
 ```python
 import shutil
 import subprocess
-import sys
 import tempfile
 import zipfile
 from pathlib import Path
@@ -64,8 +63,7 @@ from matplotlib.colors import BoundaryNorm, ListedColormap
 from matplotlib.patches import RegularPolygon
 from pyproj import Transformer
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 OSM_URL = (

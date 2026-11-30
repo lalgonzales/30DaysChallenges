@@ -33,7 +33,6 @@ Earth [@naturalearth].
 
 ```python
 import io
-import sys
 import zipfile
 from urllib.parse import urlencode
 from urllib.request import urlopen
@@ -46,8 +45,7 @@ import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap, LogNorm
 from shapely.geometry import Polygon
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 BBOX = dict(minlongitude=-94, maxlongitude=-76, minlatitude=6, maxlatitude=19)

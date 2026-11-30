@@ -111,15 +111,12 @@ it. Only the UTM 16N panel carries a scale bar: it is the one where a
 kilometre on the map is a kilometre on the ground across the country.
 
 ```python
-import sys
-
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
 from shapely import Polygon, unary_union
 from shapely.affinity import translate
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 plt.rcParams["font.family"] = "Source Sans 3"
 BG, PANEL, INK, INK_2, EDGE = "#eef1f4", "#f9fafb", "#16202a", "#55626e", "#ffffff"

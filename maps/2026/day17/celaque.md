@@ -32,7 +32,6 @@ to UTM at 30 m.
 
 ```python
 import subprocess
-import sys
 import tempfile
 from pathlib import Path
 
@@ -43,8 +42,7 @@ from matplotlib.colors import LightSource
 import numpy as np
 import rasterio
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 WFS = "https://geoserver.icf.gob.hn/icfpub/wfs"
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres

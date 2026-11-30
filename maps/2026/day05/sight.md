@@ -36,7 +36,6 @@ installed on the system.
 
 ```python
 import subprocess
-import sys
 import tempfile
 from pathlib import Path
 
@@ -49,8 +48,7 @@ import pandas as pd
 import rasterio
 from rasterio.features import rasterize
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 WFS = "https://geoserver.icf.gob.hn/icfpub/wfs"
 CRS = 32616  # WGS 84 / UTM zone 16N, the ICF layers' own CRS, in metres

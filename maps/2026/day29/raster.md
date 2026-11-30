@@ -44,7 +44,6 @@ mosaic with GDAL [@gdal].
 
 ```python
 import subprocess
-import sys
 from pathlib import Path
 
 import geopandas as gpd
@@ -57,8 +56,7 @@ from rasterio.windows import from_bounds
 from rasterio.windows import transform as window_transform
 from shapely.geometry import box
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 CELL = 100  # metres, the map's pixel

@@ -41,7 +41,6 @@ today's, as context.
 
 ```python
 import json
-import sys
 import time
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -54,8 +53,7 @@ import pandas as pd
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.ops import linemerge, split
 
-sys.path.append("../..")  # maps/, for the shared scale bar and north arrow
-from cartography import add_north_arrow, add_scale_bar
+from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
 USER = "lalgonzales"
