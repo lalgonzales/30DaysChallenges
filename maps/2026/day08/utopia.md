@@ -47,9 +47,9 @@ from pathlib import Path
 
 import geopandas as gpd
 import matplotlib.pyplot as plt
-from matplotlib.colors import LinearSegmentedColormap
 import numpy as np
 import rasterio
+from matplotlib.colors import LinearSegmentedColormap
 from rasterio.features import geometry_mask
 from rasterio.warp import Resampling, reproject
 from rasterio.windows import Window

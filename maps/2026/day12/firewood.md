@@ -42,8 +42,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import requests
-from matplotlib.lines import Line2D
-from matplotlib.patches import Patch
 
 from mapfurniture import add_north_arrow, add_scale_bar
 
@@ -109,7 +107,9 @@ def read_volume(pdf: Path) -> dict | None:
     code = re.search(r"Municipio\s+(?:del?\s+)?.+?\s*(\d{2})\s*-\s*\d{2}", head)
     start = text.rfind("Cuadro 12:")  # the last one: the first can be the index
     table = text[start : text.find("Cuadro 13:", start)]
-    rows = re.findall(r"^\s*(\S.*?)\s{2,}((?:[\d,]+\s+){6}[\d,]+)\s*$", table, re.M)
+    rows = re.findall(
+        r"^\s*(\S.*?)\s{2,}((?:[\d,]+\s+){6}[\d,]+)\s*$", table, re.MULTILINE
+    )
     name, numbers = rows[6]
     values = [int(n.replace(",", "")) for n in numbers.split()]
     return {"dep": code.group(1), "municipio": name.strip()} | dict(
@@ -404,7 +404,13 @@ def draw_map(lang: str) -> plt.Figure:
             color=INK,
             ha="center",
             va="center",
-            arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkA=4, shrinkB=0),
+            arrowprops={
+                "arrowstyle": "-",
+                "color": INK,
+                "lw": 0.6,
+                "shrinkA": 4,
+                "shrinkB": 0,
+            },
             zorder=5,
         )
 

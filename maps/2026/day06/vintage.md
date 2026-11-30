@@ -34,10 +34,9 @@ ICF's municipalities layer [@icf-limite-municipios].
 ```python
 import geopandas as gpd
 import matplotlib.pyplot as plt
+import numpy as np
 from matplotlib import patheffects
 from matplotlib.patches import Rectangle
-import numpy as np
-import pandas as pd
 from pyproj import Transformer
 
 from mapfurniture import add_north_arrow, add_scale_bar
@@ -295,7 +294,7 @@ def draw_chart(fig: plt.Figure, ax: plt.Axes, text: dict) -> None:
         fontsize=8.5,
         color=INK,
         style="italic",
-        arrowprops=dict(arrowstyle="-", color=INK, lw=0.5),
+        arrowprops={"arrowstyle": "-", "color": INK, "lw": 0.5},
     )
     inset.set_title(text["chart"], fontsize=9.5, color=INK, loc="left")
     inset.set_xticks([1960, 1980, 2000, 2020])
@@ -372,7 +371,7 @@ def draw_map(lang: str) -> plt.Figure:
             path_effects=HALO,
             zorder=6,
             ha="right" if dx < 0 else "left",
-            arrowprops=dict(arrowstyle="-", color=INK, lw=0.5),
+            arrowprops={"arrowstyle": "-", "color": INK, "lw": 0.5},
         )
     ax.annotate(
         text["swan"],
@@ -384,7 +383,7 @@ def draw_map(lang: str) -> plt.Figure:
         ha="right",
         va="top",
         zorder=6,
-        arrowprops=dict(arrowstyle="-|>", color=INK, lw=0.6),
+        arrowprops={"arrowstyle": "-|>", "color": INK, "lw": 0.6},
     )
     ax.text(
         420_000,

@@ -215,7 +215,20 @@ TEXT = {
             "Luis Alfredo López Gonzales · #30DayMapChallenge Day 24 · Network · "
             "Robinson projection · made in Python with AI help"
         ),
-        "months": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(),
+        "months": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec",
+        ],
         "week": "Week of {d} {m} {y}",
     },
     "es": {
@@ -248,7 +261,20 @@ TEXT = {
             "Luis Alfredo López Gonzales · #30DayMapChallenge Día 24 · Network · "
             "proyección Robinson · hecho en Python con ayuda de IA"
         ),
-        "months": "ene feb mar abr may jun jul ago sep oct nov dic".split(),
+        "months": [
+            "ene",
+            "feb",
+            "mar",
+            "abr",
+            "may",
+            "jun",
+            "jul",
+            "ago",
+            "sep",
+            "oct",
+            "nov",
+            "dic",
+        ],
         "week": "Semana del {d} de {m} de {y}",
     },
 }

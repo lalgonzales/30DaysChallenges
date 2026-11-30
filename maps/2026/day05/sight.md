@@ -41,11 +41,11 @@ from pathlib import Path
 
 import geopandas as gpd
 import matplotlib.pyplot as plt
-from matplotlib import patheffects
-from matplotlib.colors import BoundaryNorm, LightSource, ListedColormap
 import numpy as np
 import pandas as pd
 import rasterio
+from matplotlib import patheffects
+from matplotlib.colors import BoundaryNorm, LightSource, ListedColormap
 from rasterio.features import rasterize
 
 from mapfurniture import add_north_arrow, add_scale_bar

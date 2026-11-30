@@ -329,7 +329,7 @@ def draw_map(lang: str) -> plt.Figure:
             ha=ha,
             va="center",
             path_effects=HALO,
-            arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.6),
+            arrowprops={"arrowstyle": "-", "color": MUTED, "linewidth": 0.6},
         )
 
     # The title sits over the Caribbean, beside the map, not in a header band

@@ -59,7 +59,6 @@ import numpy as np
 import pandas as pd
 import pyogrio
 import shapely
-from matplotlib.colors import BoundaryNorm, ListedColormap
 from matplotlib.patches import RegularPolygon
 from pyproj import Transformer
 
@@ -386,7 +385,7 @@ def draw_map(lang: str) -> plt.Figure:
         style="italic",
         ha="right",
         va="center",
-        arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkB=6),
+        arrowprops={"arrowstyle": "-", "color": INK, "lw": 0.6, "shrinkB": 6},
         zorder=4,
     )
 

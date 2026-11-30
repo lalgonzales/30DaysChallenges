@@ -33,9 +33,9 @@ shows where those zones are and how many of the plans each one gathers.
 ```python
 import geopandas as gpd
 import matplotlib.pyplot as plt
-from matplotlib import patheffects
 import numpy as np
 import pandas as pd
+from matplotlib import patheffects
 from sklearn.cluster import HDBSCAN
 
 from mapfurniture import add_north_arrow, add_scale_bar
