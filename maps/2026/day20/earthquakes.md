@@ -33,14 +33,12 @@ Earth [@naturalearth].
 
 ```python
 import io
-import zipfile
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
 import geopandas as gpd
 import h3
 import matplotlib.pyplot as plt
-import numpy as np
 import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap, LogNorm
 from shapely.geometry import Polygon
@@ -48,7 +46,7 @@ from shapely.geometry import Polygon
 from mapfurniture import add_north_arrow, add_scale_bar
 
 CRS = 32616  # WGS 84 / UTM zone 16N, in metres
-BBOX = dict(minlongitude=-94, maxlongitude=-76, minlatitude=6, maxlatitude=19)
+BBOX = {"minlongitude": -94, "maxlongitude": -76, "minlatitude": 6, "maxlatitude": 19}
 QUERY = dict(
     format="csv",
     starttime="1975-01-01",
@@ -171,9 +169,9 @@ strong_in = strong.clip(frame)
 
 # The three strong ones from the northern edge, labelled on the map
 LABELS = {
-    "1976": dict(dx=-30_000, dy=95_000, ha="right"),
-    "2009": dict(dx=-20_000, dy=80_000, ha="right"),
-    "2018": dict(dx=40_000, dy=70_000, ha="left"),
+    "1976": {"dx": -30_000, "dy": 95_000, "ha": "right"},
+    "2009": {"dx": -20_000, "dy": 80_000, "ha": "right"},
+    "2018": {"dx": 40_000, "dy": 70_000, "ha": "left"},
 }
 
 TEXT = {
@@ -262,7 +260,7 @@ def draw_map(lang: str) -> plt.Figure:
                 ha=spec["ha"],
                 fontsize=9,
                 color=INK,
-                arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkB=6),
+                arrowprops={"arrowstyle": "-", "color": INK, "lw": 0.6, "shrinkB": 6},
                 zorder=5,
             )
 

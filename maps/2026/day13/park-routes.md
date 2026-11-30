@@ -45,11 +45,11 @@ import tempfile
 from pathlib import Path
 
 import folium
-from branca.element import Template
 import geopandas as gpd
 import numpy as np
 import rasterio
 import shapely
+from branca.element import Template
 from matplotlib.colors import to_rgba
 from rasterio.mask import mask
 from scipy.sparse import coo_matrix

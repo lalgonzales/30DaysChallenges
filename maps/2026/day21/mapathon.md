@@ -40,10 +40,10 @@ my changesets in the OSM API. The coastline, roads and place names are
 today's, as context.
 
 ```python
+import itertools
 import json
 import time
 import xml.etree.ElementTree as ET
-from collections import defaultdict
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -258,7 +258,7 @@ pieces = list(split(box(x0, y0, x1, y1), shore).geoms)
 right, left = [], []
 for part in getattr(shore, "geoms", [shore]):
     coords = list(part.coords)
-    for (ax_, ay), (bx, by) in zip(coords[:-1], coords[1:]):
+    for (ax_, ay), (bx, by) in itertools.pairwise(coords):
         dx, dy = bx - ax_, by - ay
         norm = (dx**2 + dy**2) ** 0.5 or 1
         mx, my = (ax_ + bx) / 2, (ay + by) / 2

@@ -306,7 +306,13 @@ def draw_map(lang: str) -> plt.Figure:
             ha="center",
             va="center",
             linespacing=1.15,
-            arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6, shrinkA=3, shrinkB=0),
+            arrowprops={
+                "arrowstyle": "-",
+                "color": MUTED,
+                "lw": 0.6,
+                "shrinkA": 3,
+                "shrinkB": 0,
+            },
         )
     add_scale_bar(ax, loc="lower left", color=INK_2, share=0.12)
     add_north_arrow(ax, xy=(0.93, 0.95), color=INK_2)
@@ -317,7 +323,7 @@ def draw_map(lang: str) -> plt.Figure:
         colors=[COLOR[g] for g in GROUPS],
         startangle=90,
         counterclock=False,
-        wedgeprops=dict(width=0.32, edgecolor=BG, linewidth=2),
+        wedgeprops={"width": 0.32, "edgecolor": BG, "linewidth": 2},
     )
     for wedge, g in zip(wedges, GROUPS):
         angle = np.deg2rad((wedge.theta1 + wedge.theta2) / 2)
