@@ -1,0 +1,47 @@
+---
+title: "Privacy Policy"
+description: "What data this site collects from visitors and how to control it."
+toc: true
+---
+
+*Last updated: December 2026*
+
+## Who is responsible
+
+This site shows the maps and charts **Luis Alfredo López Gonzales** made for the #30DayMapChallenge and #30DayChartChallenge. It is published on **GitHub Pages**; its code is at <https://github.com/lalgonzales/30DaysChallenges>.
+
+## Data collected
+
+The site **does not collect personal data directly**: it has no forms, user accounts or comments.
+
+### Google Analytics (through Google Tag Manager)
+
+If you accept it in the cookie notice, the site loads **Google Tag Manager (GTM-TN3D6RFJ)**, which runs **Google Analytics 4** to learn how the site is used:
+
+- Pages visited and time on page
+- Approximate country or region (Google Analytics 4 does not log or store IP addresses)
+- Device type and browser
+- Where the visit came from (direct link, search engine, social network)
+
+This data does not include your name or email. **If you don't accept, Google Tag Manager and Google Analytics are not loaded.** Google processes this data under its [Privacy Policy](https://policies.google.com/privacy).
+
+## Cookies
+
+This site's cookies are for statistics only, never for advertising, and are set only after you accept:
+
+| Cookie | Purpose | Duration |
+|:-------|:--------|:---------|
+| `_ga` | Tell unique visitors apart | 2 years |
+| `_ga_*` | Keep the session state | 2 years |
+
+The notice stores your choice in the site's own cookies (`cookie_consent_level`, `cookie_consent_user_accepted`, `cookie_consent_user_consent_token`) so it doesn't ask again; these send data to no one.
+
+**Change your choice:** <a href="#" id="open_preferences_center">Cookie preferences</a>. You can also clear the site's cookies in your browser or install the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+
+## Your rights
+
+You can withdraw your consent at any time with the link above. Since this site stores no personal data of its own, to access or delete the data Google collected, use the tools in [your Google account](https://myaccount.google.com/) or [Google's Privacy Policy](https://policies.google.com/privacy).
+
+## Links to other sites
+
+This site links to others (GitHub, data sources, social networks). This policy covers this site only; each linked site has its own.
